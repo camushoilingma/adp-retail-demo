@@ -1,0 +1,10 @@
+requests
+beautifulsoup4
+lxml
+tencentcloud-sdk-python-common
+tencentcloud-sdk-python-lke
+cos-python-sdk-v5
+websocket-client
+flask
+deep-translator
+openpyxl

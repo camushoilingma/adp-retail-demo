@@ -1,0 +1,28 @@
+# ── Tencent Cloud credentials (used by the Terraform provider) ──
+secret_id  = "YOUR_TENCENT_SECRET_ID"
+secret_key = "YOUR_TENCENT_SECRET_KEY"
+
+# ── Instance configuration ──
+region        = "ap-singapore"
+zone          = "ap-singapore-3"
+instance_name = "tcshop-chatbot"
+
+# Run `terraform plan` first — the output will list available bundles/blueprints.
+# Then set these to real values:
+bundle_id    = "bundle_gen_mc_med2_01"
+blueprint_id = ""  # leave empty to auto-select Ubuntu 22.04
+
+period     = 1
+renew_flag = "NOTIFY_AND_MANUAL_RENEW"
+
+# ── App-level secrets (written to /opt/tcshop-chatbot/.env on the server) ──
+app_tencent_secret_id  = "YOUR_TENCENT_SECRET_ID"
+app_tencent_secret_key = "YOUR_TENCENT_SECRET_KEY"
+app_adp_bot_biz_id     = ""
+app_adp_app_key        = ""
+app_adp_region         = "ap-jakarta"
+
+# ── MCP BigQuery (optional; deploy script uploads googlekey.json and runs container) ──
+# bq_project  = "e-commerce-488012"
+# bq_datasets = "olist_data"
+# bq_location = "US"

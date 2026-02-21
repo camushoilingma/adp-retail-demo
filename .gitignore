@@ -1,0 +1,35 @@
+# Environment and secrets
+.env
+.env.*
+!.env.example
+googlekey.json
+*-*.json
+*.pem
+
+# Python
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+*.swp
+*~
+
+# Archives / local junk (do not commit)
+archive*.zip
+
+# Data / cache (optional: remove if you want to track data)
+.hf_cache/
+
+# Terraform (terraform/ has its own .gitignore for tfvars/state)
+*.tfstate
+*.tfstate.backup
+.terraform/

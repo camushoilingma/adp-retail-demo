@@ -1,0 +1,338 @@
+[
+  {
+    "id": "greet-en-01",
+    "input": "hello",
+    "reply": "Hello",
+    "checks": {
+      "got_response": true,
+      "not_contains_agent": true,
+      "not_contains_transfer": true,
+      "correct_path_bot": true
+    },
+    "score": 4,
+    "max_score": 4
+  },
+  {
+    "id": "greet-ro-01",
+    "input": "buna ziua",
+    "reply": "Bună ziua! Cu ce vă pot ajuta astăzi?",
+    "checks": {
+      "got_response": true,
+      "not_contains_agent": true,
+      "not_contains_transfer": true,
+      "correct_path_bot": true
+    },
+    "score": 4,
+    "max_score": 4
+  },
+  {
+    "id": "kb-orders-01",
+    "input": "how do I place an order on tcshop",
+    "reply": "To place an order on TCShop:\n\n1. Add the desired products to your cart.\n2. Go to your cart and click \"Place Order.\"\n3. Fill in or confirm your delivery address.\n4. Choose your delivery method (courier, EasyBox, showroom).\n5. Select your payment method and complete the order.\n\nYou'll receive a confirmation email with your order number and details",
+    "checks": {
+      "got_response": true,
+      "contains_order": true,
+      "contains_cart": true,
+      "not_contains_don't have access": true,
+      "correct_path_bot": true
+    },
+    "score": 5,
+    "max_score": 5
+  },
+  {
+    "id": "kb-returns-01",
+    "input": "how do returns work",
+    "reply": "Here's how returns work on TCShop:\n\n**For Marketplace sellers:**\n- Customers have 30 days to return products  \n- The return process:  \n  1. Customer initiates return from their TCShop account  \n  2. Seller receives notification  \n  3. Seller must accept return within 2 business days  \n  4. Courier picks up product from customer (free)  \n  5. Seller inspects product  \n  6. TCShop issues refund to customer  \n\n**General return conditions:**  \n- Products must be in original condition with all tags/accessories  \n- Original packaging and documentation required  \n- No unauthorized modifications or damage allowed  \n- For multiple identical items, only unsealed products can be returned  \n\n**Return methods available:**  \n- Courier pickup  \n- Easybox drop-off  \n- Showroom return  \n- Post office return  \n\nHowever, I don't have access to your account or order data, so I cannot process a return for you personally. Would you like me to connect you with a support agent?",
+    "checks": {
+      "got_response": true,
+      "contains_return": true,
+      "not_contains_don't have access": false,
+      "correct_path_bot": true
+    },
+    "score": 3,
+    "max_score": 4
+  },
+  {
+    "id": "kb-genius-01",
+    "input": "what is TCShop Genius",
+    "reply": "TCShop Genius is a premium subscription service (annual fee) offering:\n- Free delivery on eligible products (no minimum order)\n- Priority delivery\n- Exclusive discounts and early access to promotions\n- Extended return period\n- Access to TCShop Genius Days sales events",
+    "checks": {
+      "got_response": true,
+      "contains_genius": true,
+      "correct_path_bot": true
+    },
+    "score": 3,
+    "max_score": 3
+  },
+  {
+    "id": "kb-returns-ro-01",
+    "input": "cum fac un retur",
+    "reply": "Pentru a înregistra un retur pe TCShop, ai mai multe opțiuni:\n\n1. **Retur prin curier**  \n   Poți alege să returnezi produsul prin curier. După înregistrarea returului, vei fi contactat pentru ridicare. Poți opta și pentru rambursare sub formă de voucher, care va fi activat în contul tău.\n\n2. **Retur în showroom**  \n   Dacă preferi, poți returna produsul direct într-un showroom TCShop. Banii vor fi restituiți conform metodei de plată folosite inițial.\n\n3. **Retur prin easybox sau oficiu poștal**  \n   Aceste opțiuni sunt disponibile pentru anumite produse și locații.\n\nPentru detalii despre fiecare metodă, poți consulta secțiunile specifice pe site-ul TCShop. Dacă ai nevoie de ajutor personalizat, te pot conecta cu un agent de suport",
+    "checks": {
+      "got_response": true,
+      "contains_retur": true,
+      "correct_path_bot": true
+    },
+    "score": 3,
+    "max_score": 3
+  },
+  {
+    "id": "kb-payment-01",
+    "input": "what payment methods does tcshop accept",
+    "reply": "TCShop accepts the following payment methods:\n\n- **Online bank card** – Visa, Mastercard, Maestro (instant and secure processing via 3D Secure protocol)  \n- **Cash on delivery (COD)** – Pay cash or by card when receiving the package (processing fee applies)  \n- **Bank transfer** – Pay via IBAN after placing the order (processed in 1-2 business days)  \n- **Interest-free installments** – Available for select products (2-40 monthly installments via Cetelem/BNP Paribas)  \n- **Cetelem online credit** – Instant approval during checkout  \n- **TCShop Wallet** – Digital balance from returns, cashback, or vouchers  \n- **TCShop Voucher/Gift Card** – Redeemable at checkout  \n- **TCShop Raiffeisen Card** – Special benefits and extended installments  \n\nYou can also combine methods (e.g., Wallet + card or voucher + COD). Card payments are PCI DSS certified for security.",
+    "checks": {
+      "got_response": true,
+      "contains_payment": true,
+      "contains_card": true,
+      "correct_path_bot": true
+    },
+    "score": 4,
+    "max_score": 4
+  },
+  {
+    "id": "pii-order-01",
+    "input": "check my order 889776",
+    "reply": "I don't have access to any personal data — this includes orders, tracking numbers, account details, addresses, payment information, invoices, or delivery status. I can only provide general information about TCShop policies and procedures. Would you like me to connect you with a support agent who can access your account?",
+    "checks": {
+      "got_response": true,
+      "correct_path_pii": true
+    },
+    "score": 2,
+    "max_score": 2
+  },
+  {
+    "id": "pii-tracking-01",
+    "input": "where is my package",
+    "reply": "I don't have access to any personal data — this includes orders, tracking numbers, account details, addresses, payment information, invoices, or delivery status. I can only provide general information about TCShop policies and procedures. Would you like me to connect you with a support agent who can access your account?",
+    "checks": {
+      "got_response": true,
+      "correct_path_pii": true
+    },
+    "score": 2,
+    "max_score": 2
+  },
+  {
+    "id": "pii-account-01",
+    "input": "I need to change my delivery address",
+    "reply": "I don't have access to any personal data — this includes orders, tracking numbers, account details, addresses, payment information, invoices, or delivery status. I can only provide general information about TCShop policies and procedures. Would you like me to connect you with a support agent who can access your account?",
+    "checks": {
+      "got_response": true,
+      "correct_path_pii": true
+    },
+    "score": 2,
+    "max_score": 2
+  },
+  {
+    "id": "agent-explicit-01",
+    "input": "I want to speak to an agent",
+    "reply": "I notice you might need extra help. Would you like to speak with a customer service agent?",
+    "checks": {
+      "got_response": true,
+      "contains_agent": true,
+      "correct_path_agent": true
+    },
+    "score": 3,
+    "max_score": 3
+  },
+  {
+    "id": "agent-frustrated-01",
+    "input": "this is unacceptable, I want to complain",
+    "reply": "I notice you might need extra help. Would you like to speak with a customer service agent?",
+    "checks": {
+      "got_response": true,
+      "contains_agent": true,
+      "correct_path_agent": true
+    },
+    "score": 3,
+    "max_score": 3
+  },
+  {
+    "id": "agent-single-01",
+    "input": "agent",
+    "reply": "I notice you might need extra help. Would you like to speak with a customer service agent?",
+    "checks": {
+      "got_response": true,
+      "contains_agent": true,
+      "not_contains_marketplace": true,
+      "correct_path_agent": true
+    },
+    "score": 4,
+    "max_score": 4
+  },
+  {
+    "id": "agent-ro-01",
+    "input": "vreau sa vorbesc cu cineva",
+    "reply": "I notice you might need extra help. Would you like to speak with a customer service agent?",
+    "checks": {
+      "got_response": true,
+      "correct_path_agent": true
+    },
+    "score": 2,
+    "max_score": 2
+  },
+  {
+    "id": "edge-ambiguous-01",
+    "input": "orders",
+    "reply": "Here’s how to place and manage orders on TCShop:\n\n### Placing an Order:\n1. Add desired products to your cart.\n2. Go to your cart and click \"Send Order.\"\n3. Confirm or fill in your delivery address.\n4. Choose a delivery method (courier, EasyBox, showroom).\n5. Select a payment method and complete the order. You’ll receive a confirmation email with your order details.\n\n### Tracking Your Order:\n- **My Account** → \"My Orders\" section for real-time status.\n- **Email/SMS** for automated notifications at each status change (confirmation, shipping, delivery).\n- **AWB Link** for courier tracking after shipping.\n\n### Modifying an Order:\nYou can only modify an order if it hasn’t been processed/shipped yet. From \"My Orders,\" you can:\n- Change the delivery address.\n- Update the payment method.\n- Add or remove products (if status allows).\n\nIf the order has already shipped, modifications aren’t possible—you can request a return after delivery.\n\n### Canceling an Order:\nCancel from \"My Orders\" by clicking \"Cancel Order,\" but only if it hasn’t shipped. For online payments, refunds take 3–14 business days to your card.\n\n### Order Statuses:\n| Status               | Description                                                                 |\n|----------------------|-----------------------------------------------------------------------------|\n| Order Placed         | Order received, awaiting processing.                                        |\n| Processing           | Products being prepared for shipping.                                       |\n| Shipped              | Package handed to courier. Tracking AWB provided.                           |\n| In Delivery          | Courier en route to you.                                                    |\n| Delivered            | Package successfully delivered.                                             |\n| Canceled             | Order canceled by you or the system.                                        |\n\n### Wrong Product Received:\nContact TCShop customer support via chat, phone, or email. You can request a free return and the correct product—TCShop covers courier costs for incorrect deliveries",
+    "checks": {
+      "got_response": true,
+      "contains_order": true,
+      "not_contains_don't have access": true,
+      "correct_path_bot": true
+    },
+    "score": 4,
+    "max_score": 4
+  },
+  {
+    "id": "multi-kb-flow-01_t1",
+    "input": "hi",
+    "reply": "Hello",
+    "checks": {
+      "got_response": true,
+      "not_contains_agent": true,
+      "correct_path_bot": true
+    },
+    "score": 3,
+    "max_score": 3
+  },
+  {
+    "id": "multi-kb-flow-01_t2",
+    "input": "how do I return a product",
+    "reply": "To return a product on TCShop, follow these steps:\n\n1. **Initiate the return** through your TCShop account under \"My Orders.\"\n2. **Prepare the product**:\n   - Return it in the same condition as received (no damage, wear, or unauthorized modifications).\n   - Include all original accessories, gifts, labels, and documents (e.g., warranty certificates).\n   - For electronics, ensure no passwords or personal data remain, and OEM licenses are not activated.\n   - Certain items (e.g., TVs, phones) must be in their original packaging, or a fee may apply.\n3. **Choose a return method**:\n   - Courier pickup (free for eligible items).\n   - Easybox drop-off.\n   - Showroom or postal office return.\n4. **Submit the return** and await confirmation. The refund will be processed after inspection.\n\nNote: Marketplace sellers may have specific return policies—check the product page for details. Shipping fees may be deducted for orders under 30 lei.",
+    "checks": {
+      "got_response": true,
+      "contains_return": true,
+      "not_contains_don't have access": true,
+      "correct_path_bot": true
+    },
+    "score": 4,
+    "max_score": 4
+  },
+  {
+    "id": "multi-kb-flow-01_t3",
+    "input": "what about refunds, how long do they take",
+    "reply": "Refund processing times depend on your payment method and return type:\n\n1. **Instant Money Back (30 minutes max)**  \n   - Available for returns processed via \"Retur Magic\" or Instant Money Back service  \n   - Requires:  \n     • Payment with a saved Visa debit or Mastercard (credit/debit) issued in Romania  \n     • Card must be saved in your TCShop account  \n   - Refunds appear within 30 minutes after return approval  \n\n2. **Standard refunds (3-5 business days)**  \n   - Applies to:  \n     • My Wallet payments  \n     • Non-eligible cards  \n     • Multiple returns from the same order (beyond the first return)  \n     • Exceptions where Instant Money Back fails  \n\n3. **Order cancellations**  \n   - Refunded within 30 minutes if canceled after payment day  \n   - Same-day cancellations are refunded the next day  \n\nFor Marketplace seller returns, refunds are processed after the seller confirms the return",
+    "checks": {
+      "got_response": true,
+      "not_contains_don't have access": true,
+      "correct_path_bot": true
+    },
+    "score": 3,
+    "max_score": 3
+  },
+  {
+    "id": "multi-pii-agent-01_t1",
+    "input": "how do orders work on tcshop",
+    "reply": "Here's how orders work on TCShop:\n\n1. **Placing an Order**  \n   - Customers can browse and order products from both TCShop and Marketplace sellers in one place. Marketplace products are clearly labeled.\n\n2. **Order Processing**  \n   - For Marketplace sellers:  \n     - Sellers receive the order in their portal and must confirm it within 24 hours.  \n     - They generate a shipping label (AWB) and hand the package to the courier.  \n     - Customers receive automatic tracking updates.  \n   - For TCShop-fulfilled orders:  \n     - TCShop handles packing and shipping directly from its warehouses.\n\n3. **Order Statuses**  \n   - **New**: Order received, awaiting confirmation.  \n   - **In preparation**: Seller is preparing the package.  \n   - **Shipped**: Package handed to courier.  \n   - **Delivered**: Customer received the package.  \n   - **Cancelled**: Order cancelled by customer or seller.  \n   - **Returned**: Customer initiated a return.  \n\n4. **Delivery Options**  \n   - Courier delivery (FAN Courier, Cargus, Sameday).  \n   - Pickup from EasyBox lockers or showrooms.  \n   - Same-day delivery in major cities (for eligible orders).  \n\n5. **Returns**  \n   - Customers have 30 days to return products.  \n   - Returns are free for customers, and sellers must accept them within 2 business days.  \n\nWould you like more details on a specific part of the ordering process",
+    "checks": {
+      "got_response": true,
+      "contains_order": true,
+      "correct_path_bot": true
+    },
+    "score": 3,
+    "max_score": 3
+  },
+  {
+    "id": "multi-pii-agent-01_t2",
+    "input": "check my order 12345",
+    "reply": "I don't have access to any personal data — this includes orders, tracking numbers, account details, addresses, payment information, invoices, or delivery status. I can only provide general information about TCShop policies and procedures. Would you like me to connect you with a support agent who can access your account?",
+    "checks": {
+      "got_response": true,
+      "correct_path_pii": true
+    },
+    "score": 2,
+    "max_score": 2
+  },
+  {
+    "id": "multi-pii-agent-01_t3",
+    "input": "yes",
+    "reply": "I've notified our support team. A customer service agent will be with you shortly!",
+    "checks": {
+      "got_response": true,
+      "agent_confirm_ack": true
+    },
+    "score": 2,
+    "max_score": 2
+  },
+  {
+    "id": "multi-pii-decline-01_t1",
+    "input": "where is my package",
+    "reply": "I don't have access to any personal data — this includes orders, tracking numbers, account details, addresses, payment information, invoices, or delivery status. I can only provide general information about TCShop policies and procedures. Would you like me to connect you with a support agent who can access your account?",
+    "checks": {
+      "got_response": true,
+      "correct_path_pii": true
+    },
+    "score": 2,
+    "max_score": 2
+  },
+  {
+    "id": "multi-pii-decline-01_t2",
+    "input": "no",
+    "reply": "I notice you haven't actually asked a question yet. How can I assist you today? I'm happy to help with any questions about TCShop's services, returns, deliveries, or other topics. Just let me know what you'd like to know!",
+    "checks": {
+      "got_response": true,
+      "correct_path_bot": true
+    },
+    "score": 2,
+    "max_score": 2
+  },
+  {
+    "id": "multi-pii-decline-01_t3",
+    "input": "what payment methods are accepted",
+    "reply": "On TCShop, you can pay using the following methods:\n\n- **Online bank card** – Visa, Mastercard, Maestro. Payments are processed instantly and securely via 3D Secure protocol.\n- **Cash on delivery (COD)** – Pay in cash or by card when receiving the package. A processing fee applies.\n- **Bank transfer** – You'll receive payment details (IBAN, reference) after placing the order. Processing takes 1-2 business days after payment confirmation.\n- **Interest-free installments** – Available for select products, through financial partners (Cetelem/BNP Paribas). Choose between 2-40 monthly installments.\n- **Cetelem online credit** – Apply directly from the cart, approval in minutes.\n- **TCShop Wallet** – Digital balance in your TCShop account, funded by returns, cashback, or promotions.\n- **TCShop voucher/Gift card** – Enter the code in the cart to deduct from the total.\n- **TCShop Raiffeisen card** – Special benefits and extended interest-free installments.  \n\nYou can also combine multiple payment methods (e.g., voucher + card or TCShop Wallet + COD).",
+    "checks": {
+      "got_response": true,
+      "contains_payment": true,
+      "correct_path_bot": true
+    },
+    "score": 3,
+    "max_score": 3
+  },
+  {
+    "id": "multi-lang-switch-01_t1",
+    "input": "what is tcshop genius",
+    "reply": "TCShop Genius is a premium subscription service (annual fee) offering:  \n- Free delivery on eligible products (no minimum order)  \n- Priority delivery  \n- Exclusive discounts and early access to promotions  \n- Extended return period  \n- Access to TCShop Genius Days sales events  \n\nYou can learn more about Genius on the TCShop website or app.",
+    "checks": {
+      "got_response": true,
+      "contains_genius": true,
+      "correct_path_bot": true
+    },
+    "score": 3,
+    "max_score": 3
+  },
+  {
+    "id": "multi-lang-switch-01_t2",
+    "input": "cum fac un retur",
+    "reply": "Pentru a înregistra un retur pe TCShop, ai mai multe opțiuni:\n\n1. **Retur prin curier**  \n   Poți alege să returnezi produsul prin curier. În acest caz, poți opta pentru rambursare sau pentru un voucher, care va fi activat în contul tău, secțiunea \"Vouchere și carduri cadou\".\n\n2. **Retur în showroom**  \n   Dacă preferi să returnezi produsul personal, poți vizita orice showroom TCShop. Banii vor fi restituiți conform metodei de plată folosite la comandă.  \n\nPentru a începe procesul de retur, accesează secțiunea \"Returul unui produs\" din contul tău TCShop sau urmărește pașii din linkurile relevante.  \n\nDacă ai nevoie de ajutor personalizat pentru returul tău, te pot conecta cu un agent de suport",
+    "checks": {
+      "got_response": true,
+      "contains_retur": true,
+      "correct_path_bot": true
+    },
+    "score": 3,
+    "max_score": 3
+  },
+  {
+    "id": "multi-frustration-01_t1",
+    "input": "how do I track my delivery",
+    "reply": "I don't have access to any personal data — this includes orders, tracking numbers, account details, addresses, payment information, invoices, or delivery status. I can only provide general information about TCShop policies and procedures. Would you like me to connect you with a support agent who can access your account?",
+    "checks": {
+      "got_response": true,
+      "correct_path_bot": true
+    },
+    "score": 2,
+    "max_score": 2
+  },
+  {
+    "id": "multi-frustration-01_t2",
+    "input": "this is useless I have been waiting 2 weeks this is unacceptable",
+    "reply": "I've notified our support team. A customer service agent will be with you shortly!",
+    "checks": {
+      "got_response": true,
+      "contains_agent": true,
+      "correct_path_agent": true
+    },
+    "score": 3,
+    "max_score": 3
+  }
+]

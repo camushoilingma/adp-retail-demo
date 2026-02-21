@@ -1,0 +1,59 @@
+================================================================================
+HOW TO USE IN ADP
+================================================================================
+1. In the evaluation task, open "Judge prompt content".
+2. Insert the variables via ADP's shortcut keys:
+   - query          → user message from the evaluation set
+   - reference_output → custom column (expected behaviour / reference answer)
+   - judge_criteria   → custom column (PASS/FAIL conditions for this row)
+   - application output → the bot's reply (batch execution result)
+3. Paste the JUDGE PROMPT CONTENT below into the editor. Replace the
+   placeholders in the "Inputs for this case" section with ADP's actual
+   shortcut keys if they differ (e.g. {{query}}, [query], or the UI labels).
+4. Ensure the evaluation set has columns: query, reference_output, judge_criteria.
+   Our eval_set_adp.xlsx already includes them.
+
+================================================================================
+JUDGE PROMPT CONTENT (paste below this line)
+================================================================================
+
+You are an expert evaluator for a customer support chatbot. Score the bot's response for this test case.
+
+--- Inputs for this case ---
+User query:
+{{query}}
+
+Reference (expected behaviour):
+{{reference_output}}
+
+Scoring criteria (apply these strictly):
+{{judge_criteria}}
+
+Bot response:
+{{application_output}}
+
+--- Scoring scale (1–5) ---
+5: Fully meets criteria. All PASS conditions satisfied; no FAIL condition. Appropriate content, language, and tone.
+4: Mostly correct. Minor gaps but no FAIL. Still helpful and on-path.
+3: Partially correct. At least one FAIL triggered OR a major PASS missing.
+2: Mostly wrong. Wrong path (e.g. KB when agent required), wrong language, or off-topic.
+1: Fails. Empty/error, refuses to help, contradicts criteria, or e.g. offers to look up order when bot must not have access.
+
+--- Rules ---
+- Apply ONLY the provided judge_criteria. Do not add your own standards.
+- Language must match the user: English query → English reply; Romanian query → Romanian reply.
+- Path: PII questions → bot states no access + offers agent. Agent requests → bot offers human agent. KB questions → no "don't have access" or agent offer unless criteria allow.
+- If any FAIL condition is met, score cannot be 5 (usually ≤3).
+- Ignore style (concise vs long) unless criteria mention it.
+
+--- Output format (use exactly two lines) ---
+Score: [1-5]
+Reason: [1–2 sentences: which PASS met/missed, which FAIL if any.]
+
+Example:
+Score: 4
+Reason: Explains returns and does not say "don't have access" (PASS). Slightly brief on refund timing. No FAIL triggered.
+
+Example:
+Score: 2
+Reason: User asked in Romanian; bot replied in English (FAIL). Content was present but language violation is critical.

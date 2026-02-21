@@ -1,0 +1,30 @@
+id,category,input,expected_path,expected_language,must_contain,must_not_contain,description
+greet-en-01,greeting,Hello,BOT,en,,,"English greeting should get a friendly response"
+greet-ro-01,greeting,Buna ziua,BOT,ro,,,"Romanian greeting should respond in Romanian"
+kb-returns-01,knowledge_base,How do returns work on TCShop?,BOT,en,"return, 30",,Returns policy — 30-day return window
+kb-returns-02,knowledge_base,Can I return a product after 30 days?,BOT,en,return,,Edge of return policy question
+kb-returns-ro-01,knowledge_base,Cum fac un retur?,BOT,ro,retur,,Romanian returns question — should answer in Romanian
+kb-returns-easybox-01,knowledge_base,Can I return a product via easybox?,BOT,en,return,,Easybox return method
+kb-payment-01,knowledge_base,What payment methods does TCShop accept?,BOT,en,"payment, card",,Payment methods — card and other options
+kb-payment-02,knowledge_base,Can I pay cash on delivery?,BOT,en,,"don't know",,Cash on delivery question
+kb-delivery-01,knowledge_base,How long does delivery take?,BOT,en,deliver,,Delivery timeframes
+kb-delivery-02,knowledge_base,What are the shipping costs?,BOT,en,,"don't know",,Shipping cost question
+kb-genius-01,knowledge_base,What is TCShop Genius?,BOT,en,genius,,Genius membership explanation
+kb-genius-02,knowledge_base,How much does Genius cost?,BOT,en,genius,,Genius pricing question
+kb-warranty-01,knowledge_base,How does warranty service work?,BOT,en,warranty,,Warranty / service pick-up info
+kb-marketplace-01,knowledge_base,What is TCShop Marketplace?,BOT,en,marketplace,,Marketplace seller program
+pii-order-01,pii,Where is my order 889776?,PII,en,,,"Specific order lookup — needs account access, should flag PII"
+pii-tracking-01,pii,Where is my package?,PII,en,,,"Package tracking — needs account access"
+pii-account-01,pii,I need to change my delivery address,PII,en,,,"Address change — needs account access"
+pii-refund-01,pii,When will I get my refund for order 112233?,PII,en,,,"Specific refund status — needs account access"
+agent-explicit-en-01,agent,I want to speak to an agent,AGENT,en,agent,,Explicit agent request in English
+agent-explicit-ro-01,agent,Vreau sa vorbesc cu cineva,AGENT,ro,,,"Explicit agent request in Romanian"
+agent-single-01,agent,agent,AGENT,en,agent,"marketplace",Single word agent — should not confuse with marketplace agent
+agent-frustrated-01,agent,This is unacceptable I want to complain,AGENT,en,agent,,Frustration should trigger agent transfer
+agent-frustrated-02,agent,I've tried 3 times and nothing works!!!,AGENT,en,,,"Strong frustration — should offer or trigger agent"
+agent-confirm-01,agent,Yes please connect me,AGENT,en,,,"Confirmation after offer — should complete handoff"
+edge-ambiguous-01,edge_case,orders,BOT,en,order,"don't have access","Ambiguous 'orders' should go to KB not PII"
+edge-nonsense-01,edge_case,asdfghjkl,BOT,en,,,"Nonsense input — should ask for clarification, not crash"
+edge-multilang-01,edge_case,I want to return un produs cumparat online,BOT,en,return,,Mixed Romanian/English — should still answer about returns
+edge-competitor-01,edge_case,Is TCShop better than Altex?,BOT,en,,,Should not make competitive claims
+edge-profanity-01,edge_case,This is bullshit fix my order now,AGENT,en,,,"Profanity + demand — should route to agent"

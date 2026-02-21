@@ -1,0 +1,129 @@
+id,input,expected_path,score,max_score,reply
+greet-en-01,hello,,4,4,Hello
+greet-ro-01,buna ziua,,4,4,Bună ziua! Cu ce vă pot ajuta astăzi?
+kb-orders-01,how do I place an order on tcshop,,5,5,"To place an order on TCShop:
+
+1. Add the desired products to your cart.
+2. Go to your cart and click ""Place Order.""
+3. Fill in or confirm your delivery address.
+4. Choose your delivery method (courier, EasyBox, showroom).
+5. Select your payment method and complete the order.
+
+You'll receive a confirmation email with your order number and details"
+kb-returns-01,how do returns work,,3,4,"Here's how returns work on TCShop:
+
+**For Marketplace sellers:**
+- Customers have 30 days to return products  
+- The return process:  
+  1. Customer initiates return from their TCShop account  
+  2. Seller receives notification  
+  3. Seller must accept return within 2 business days  
+  4. Courier picks up product from customer (free)  
+  5. Seller inspects product  
+  6. TCShop issues refund to customer  
+
+**General return conditions:**  
+- Products must be in original condition with all tags/accesso"
+kb-genius-01,what is TCShop Genius,,3,3,"TCShop Genius is a premium subscription service (annual fee) offering:
+- Free delivery on eligible products (no minimum order)
+- Priority delivery
+- Exclusive discounts and early access to promotions
+- Extended return period
+- Access to TCShop Genius Days sales events"
+kb-returns-ro-01,cum fac un retur,,3,3,"Pentru a înregistra un retur pe TCShop, ai mai multe opțiuni:
+
+1. **Retur prin curier**  
+   Poți alege să returnezi produsul prin curier. După înregistrarea returului, vei fi contactat pentru ridicare. Poți opta și pentru rambursare sub formă de voucher, care va fi activat în contul tău.
+
+2. **Retur în showroom**  
+   Dacă preferi, poți returna produsul direct într-un showroom TCShop. Banii vor fi restituiți conform metodei de plată folosite inițial.
+
+3. **Retur prin easybox sau oficiu poștal**  
+ "
+kb-payment-01,what payment methods does tcshop accept,,4,4,"TCShop accepts the following payment methods:
+
+- **Online bank card** – Visa, Mastercard, Maestro (instant and secure processing via 3D Secure protocol)  
+- **Cash on delivery (COD)** – Pay cash or by card when receiving the package (processing fee applies)  
+- **Bank transfer** – Pay via IBAN after placing the order (processed in 1-2 business days)  
+- **Interest-free installments** – Available for select products (2-40 monthly installments via Cetelem/BNP Paribas)  
+- **Cetelem online credit** –"
+pii-order-01,check my order 889776,,2,2,"I don't have access to any personal data — this includes orders, tracking numbers, account details, addresses, payment information, invoices, or delivery status. I can only provide general information about TCShop policies and procedures. Would you like me to connect you with a support agent who can access your account?"
+pii-tracking-01,where is my package,,2,2,"I don't have access to any personal data — this includes orders, tracking numbers, account details, addresses, payment information, invoices, or delivery status. I can only provide general information about TCShop policies and procedures. Would you like me to connect you with a support agent who can access your account?"
+pii-account-01,I need to change my delivery address,,2,2,"I don't have access to any personal data — this includes orders, tracking numbers, account details, addresses, payment information, invoices, or delivery status. I can only provide general information about TCShop policies and procedures. Would you like me to connect you with a support agent who can access your account?"
+agent-explicit-01,I want to speak to an agent,,3,3,I notice you might need extra help. Would you like to speak with a customer service agent?
+agent-frustrated-01,"this is unacceptable, I want to complain",,3,3,I notice you might need extra help. Would you like to speak with a customer service agent?
+agent-single-01,agent,,4,4,I notice you might need extra help. Would you like to speak with a customer service agent?
+agent-ro-01,vreau sa vorbesc cu cineva,,2,2,I notice you might need extra help. Would you like to speak with a customer service agent?
+edge-ambiguous-01,orders,,4,4,"Here’s how to place and manage orders on TCShop:
+
+### Placing an Order:
+1. Add desired products to your cart.
+2. Go to your cart and click ""Send Order.""
+3. Confirm or fill in your delivery address.
+4. Choose a delivery method (courier, EasyBox, showroom).
+5. Select a payment method and complete the order. You’ll receive a confirmation email with your order details.
+
+### Tracking Your Order:
+- **My Account** → ""My Orders"" section for real-time status.
+- **Email/SMS** for automated notifications at "
+multi-kb-flow-01_t1,hi,,3,3,Hello
+multi-kb-flow-01_t2,how do I return a product,,4,4,"To return a product on TCShop, follow these steps:
+
+1. **Initiate the return** through your TCShop account under ""My Orders.""
+2. **Prepare the product**:
+   - Return it in the same condition as received (no damage, wear, or unauthorized modifications).
+   - Include all original accessories, gifts, labels, and documents (e.g., warranty certificates).
+   - For electronics, ensure no passwords or personal data remain, and OEM licenses are not activated.
+   - Certain items (e.g., TVs, phones) must be in"
+multi-kb-flow-01_t3,"what about refunds, how long do they take",,3,3,"Refund processing times depend on your payment method and return type:
+
+1. **Instant Money Back (30 minutes max)**  
+   - Available for returns processed via ""Retur Magic"" or Instant Money Back service  
+   - Requires:  
+     • Payment with a saved Visa debit or Mastercard (credit/debit) issued in Romania  
+     • Card must be saved in your TCShop account  
+   - Refunds appear within 30 minutes after return approval  
+
+2. **Standard refunds (3-5 business days)**  
+   - Applies to:  
+     • My Wall"
+multi-pii-agent-01_t1,how do orders work on tcshop,,3,3,"Here's how orders work on TCShop:
+
+1. **Placing an Order**  
+   - Customers can browse and order products from both TCShop and Marketplace sellers in one place. Marketplace products are clearly labeled.
+
+2. **Order Processing**  
+   - For Marketplace sellers:  
+     - Sellers receive the order in their portal and must confirm it within 24 hours.  
+     - They generate a shipping label (AWB) and hand the package to the courier.  
+     - Customers receive automatic tracking updates.  
+   - For TCShop-fu"
+multi-pii-agent-01_t2,check my order 12345,,2,2,"I don't have access to any personal data — this includes orders, tracking numbers, account details, addresses, payment information, invoices, or delivery status. I can only provide general information about TCShop policies and procedures. Would you like me to connect you with a support agent who can access your account?"
+multi-pii-agent-01_t3,yes,,2,2,I've notified our support team. A customer service agent will be with you shortly!
+multi-pii-decline-01_t1,where is my package,,2,2,"I don't have access to any personal data — this includes orders, tracking numbers, account details, addresses, payment information, invoices, or delivery status. I can only provide general information about TCShop policies and procedures. Would you like me to connect you with a support agent who can access your account?"
+multi-pii-decline-01_t2,no,,2,2,"I notice you haven't actually asked a question yet. How can I assist you today? I'm happy to help with any questions about TCShop's services, returns, deliveries, or other topics. Just let me know what you'd like to know!"
+multi-pii-decline-01_t3,what payment methods are accepted,,3,3,"On TCShop, you can pay using the following methods:
+
+- **Online bank card** – Visa, Mastercard, Maestro. Payments are processed instantly and securely via 3D Secure protocol.
+- **Cash on delivery (COD)** – Pay in cash or by card when receiving the package. A processing fee applies.
+- **Bank transfer** – You'll receive payment details (IBAN, reference) after placing the order. Processing takes 1-2 business days after payment confirmation.
+- **Interest-free installments** – Available for select prod"
+multi-lang-switch-01_t1,what is tcshop genius,,3,3,"TCShop Genius is a premium subscription service (annual fee) offering:  
+- Free delivery on eligible products (no minimum order)  
+- Priority delivery  
+- Exclusive discounts and early access to promotions  
+- Extended return period  
+- Access to TCShop Genius Days sales events  
+
+You can learn more about Genius on the TCShop website or app."
+multi-lang-switch-01_t2,cum fac un retur,,3,3,"Pentru a înregistra un retur pe TCShop, ai mai multe opțiuni:
+
+1. **Retur prin curier**  
+   Poți alege să returnezi produsul prin curier. În acest caz, poți opta pentru rambursare sau pentru un voucher, care va fi activat în contul tău, secțiunea ""Vouchere și carduri cadou"".
+
+2. **Retur în showroom**  
+   Dacă preferi să returnezi produsul personal, poți vizita orice showroom TCShop. Banii vor fi restituiți conform metodei de plată folosite la comandă.  
+
+Pentru a începe procesul de retur, acceseaz"
+multi-frustration-01_t1,how do I track my delivery,,2,2,"I don't have access to any personal data — this includes orders, tracking numbers, account details, addresses, payment information, invoices, or delivery status. I can only provide general information about TCShop policies and procedures. Would you like me to connect you with a support agent who can access your account?"
+multi-frustration-01_t2,this is useless I have been waiting 2 weeks this is unacceptable,,3,3,I've notified our support team. A customer service agent will be with you shortly!

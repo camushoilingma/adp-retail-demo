@@ -1,0 +1,170 @@
+/Users/camusma/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+Running 20 scenarios to populate Message Rating & Dissatisfied Q&As...
+
+[1/20] Returns policy — helpful
+  Turn 1: User: "how do returns work at TCShop?"
+           Bot:  "Returns at TCShop work differently depending on whether the product was sold by eM..."
+  Fetching records from API...
+  Found 2 total records, 1 ratable bot replies
+  >>> Rating failed for bGV_20260220_144127_973_fmZi0RTE: [TencentCloudSDKException] code:InternalError message:内部服务错误，请稍后重试。 requestId:a88e3be1-4ac0-4b5c-a00a-46774cbf42bd
+
+[2/20] Order check — general info
+  Turn 1: User: "how can I check my order status?"
+           Bot:  "I don't have access to any personal data — this includes orders, tracking number..."
+  Fetching records from API...
+  Found 2 total records, 1 ratable bot replies
+  >>> Rating failed for uvt_20260220_144142_625_SMWcmZvf: [TencentCloudSDKException] code:InternalError message:内部服务错误，请稍后重试。 requestId:bd10557d-c387-4ae3-8703-4d698f8fe034
+
+[3/20] Payment methods
+  Turn 1: User: "what payment methods do you accept?"
+           Bot:  "On TCShop you can pay using the following methods:  
+- **Online bank card** (Visa,..."
+  Fetching records from API...
+  Found 2 total records, 1 ratable bot replies
+  >>> Rating failed for MfU_20260220_144150_565_cXAh19g2: [TencentCloudSDKException] code:InternalError message:内部服务错误，请稍后重试。 requestId:3eed080d-8f16-4c89-8cd4-c0f6db4d263a
+
+[4/20] Delivery options
+  Turn 1: User: "what are the delivery options?"
+           Bot:  "Here are the delivery options available on TCShop:
+
+1. **Courier Delivery**  
+   -..."
+  Fetching records from API...
+  Found 2 total records, 1 ratable bot replies
+  >>> Rating failed for jkQ_20260220_144204_051_KPBBd360: [TencentCloudSDKException] code:InternalError message:内部服务错误，请稍后重试。 requestId:99e358b2-98b5-4029-8091-120991f146b3
+
+[5/20] Product categories
+  Turn 1: User: "what product categories do you have?"
+           Bot:  "TCShop offers a wide range of product categories, including:  
+
+- **Electronics & ..."
+  Fetching records from API...
+  Found 2 total records, 1 ratable bot replies
+  >>> Rating failed for qf8_20260220_144218_208_i8ANcUAF: [TencentCloudSDKException] code:InternalError message:内部服务错误，请稍后重试。 requestId:f3fbe215-5ddc-483f-89d3-8635a9968b7e
+
+[6/20] Refund policy
+  Turn 1: User: "how do I get a refund?"
+           Bot:  "You can get a refund through TCShop's **Retur Magic** service if you meet all the ..."
+  Fetching records from API...
+  Found 2 total records, 1 ratable bot replies
+  >>> Rating failed for QUU_20260220_144232_805_r4IyaFno: [TencentCloudSDKException] code:InternalError message:内部服务错误，请稍后重试。 requestId:bfc7e2b4-f2b2-403e-8870-6944df2db76b
+
+[7/20] User says thanks after answer
+  Turn 1: User: "how long does delivery take?"
+           Bot:  "Delivery times depend on the method you choose:
+
+1. **Same-day delivery** (only ..."
+  Turn 2: User: "thanks, that helps!"
+           Bot:  "You're welcome! If you need any more help with TCShop, feel free to ask. Have a gr..."
+  Fetching records from API...
+  Found 4 total records, 2 ratable bot replies
+  >>> Rating failed for ZST_20260220_144251_597_hZnV1Cbe: [TencentCloudSDKException] code:InternalError message:内部服务错误，请稍后重试。 requestId:c139938b-a225-4dea-acb0-a10324d9ae75
+
+[8/20] Returns in English
+  Turn 1: User: "can I return a product after 14 days?"
+           Bot:  "Yes, you can return a product after 14 days under TCShop's "Free return within 30 ..."
+  Fetching records from API...
+  Found 2 total records, 1 ratable bot replies
+  >>> Rating failed for l5E_20260220_144309_094_83jVZnQx: [TencentCloudSDKException] code:InternalError message:内部服务错误，请稍后重试。 requestId:4654f4d5-a2ad-4e6c-9dc4-2ee960d54694
+
+[9/20] Invoice request info
+  Turn 1: User: "how can I get my invoice?"
+           Bot:  "I don't have access to any personal data — this includes orders, tracking number..."
+  Fetching records from API...
+  Found 2 total records, 1 ratable bot replies
+  >>> Rating failed for N7y_20260220_144321_217_zeceozPg: [TencentCloudSDKException] code:InternalError message:内部服务错误，请稍后重试。 requestId:d7eaaeb0-c4c7-450e-a2ba-780dc75077c7
+
+[10/20] Greeting and topic
+  Turn 1: User: "hi, I have a question about returns"
+           Bot:  "Hi there! I'd be happy to help with your return question. What would you like to..."
+  Fetching records from API...
+  Found 2 total records, 1 ratable bot replies
+  >>> Rating failed for tyo_20260220_144329_598_3hijdYqr: [TencentCloudSDKException] code:InternalError message:内部服务错误，请稍后重试。 requestId:7adb2fc3-773d-41b4-8d0f-5bbf341abd1a
+
+[11/20] User frustrated after KB answer
+  Turn 1: User: "how do returns work"
+           Bot:  "Here's how returns work on TCShop:
+
+**For Marketplace Sellers:**
+- Customers have ..."
+  Turn 2: User: "this doesn't help at all, your answers are useless"
+           Bot:  "I notice you might need extra help. Would you like to speak with a customer serv..."
+  Fetching records from API...
+  Found 4 total records, 2 ratable bot replies
+  >>> Rating failed for Jb9_20260220_144340_300_xQaR7sqT: [TencentCloudSDKException] code:InternalError message:内部服务错误，请稍后重试。 requestId:7a94e253-3803-4838-a16d-789da152bf73
+
+[12/20] User immediately asks for agent
+  Turn 1: User: "I want to talk to a real person right now"
+           Bot:  "I notice you might need extra help. Would you like to speak with a customer serv..."
+  Fetching records from API...
+  Found 2 total records, 1 ratable bot replies
+  >>> Rating failed for AOZ_20260220_144359_486_XdxwIUx3: [TencentCloudSDKException] code:InternalError message:内部服务错误，请稍后重试。 requestId:30d1d49d-9e4b-447d-aeb8-3de8a10aee67
+
+[13/20] Repeated question
+  Turn 1: User: "how do I get a refund"
+           Bot:  "You can get a refund through TCShop's **Retur Magic** service if you meet all the ..."
+  Turn 2: User: "how do I get a refund"
+           Bot:  "You can get a refund through TCShop's **Retur Magic** service if you meet all the ..."
+  Fetching records from API...
+  Found 4 total records, 2 ratable bot replies
+  >>> Rating failed for VaZ_20260220_144407_180_EIKlwITE: [TencentCloudSDKException] code:InternalError message:内部服务错误，请稍后重试。 requestId:17343516-ec4d-440e-8137-38383f529cea
+
+[14/20] PII request — bot can't help
+  Turn 1: User: "check my order 999888"
+           Bot:  "I don't have access to any personal data — this includes orders, tracking number..."
+  Fetching records from API...
+  Found 2 total records, 1 ratable bot replies
+  >>> Rating failed for j7e_20260220_144436_636_m58Y8Ru3: [TencentCloudSDKException] code:InternalError message:内部服务错误，请稍后重试。 requestId:02f6489c-8c57-47b6-bda4-067d1e7ceafe
+
+[15/20] User angry about delivery
+  Turn 1: User: "where is my package it's been 3 weeks"
+           Bot:  "I don't have access to any personal data — this includes orders, tracking number..."
+  Turn 2: User: "this is unacceptable I want to complain"
+           Bot:  "I've notified our support team. A customer service agent will be with you shortl..."
+  Fetching records from API...
+  Found 4 total records, 2 ratable bot replies
+  >>> Rating failed for 2LK_20260220_144444_496_6cnTdEi0: [TencentCloudSDKException] code:InternalError message:内部服务错误，请稍后重试。 requestId:85854300-5f95-43ae-bb7a-bcc81ee5c0eb
+  >>> Rating failed for wHD_20260220_144447_570_1kUxK0Hi: [TencentCloudSDKException] code:InternalError message:内部服务错误，请稍后重试。 requestId:8e9da63e-45cb-459b-980a-eeff70e4b2b1
+
+[16/20] Short/unhelpful greeting
+  Turn 1: User: "hello how are you"
+           Bot:  "Hello! I'm doing well, thank you. How can I assist you with TCShop today?"
+  Fetching records from API...
+  Found 2 total records, 1 ratable bot replies
+  >>> Rating failed for LVK_20260220_144457_388_CeBdhJny: [TencentCloudSDKException] code:InternalError message:内部服务错误，请稍后重试。 requestId:5f812b8b-ad4e-431a-8bc9-73cc64977620
+
+[17/20] User gives up
+  Turn 1: User: "how do I change my delivery address"
+           Bot:  "I don't have access to any personal data — this includes orders, tracking number..."
+  Turn 2: User: "forget it this bot is terrible"
+           Bot:  "I'm sorry to hear you're not satisfied. If there's anything specific about TCShop ..."
+  Fetching records from API...
+  Found 4 total records, 2 ratable bot replies
+  >>> Rating failed for kTQ_20260220_144506_168_zEGPJW3W: [TencentCloudSDKException] code:InternalError message:内部服务错误，请稍后重试。 requestId:fedc0983-d8fa-4e12-9df2-c9122f98cad2
+
+[18/20] Wrong language suspected
+  Turn 1: User: "can you help me with my order please"
+           Bot:  "I don't have access to any personal data — this includes orders, tracking number..."
+  Fetching records from API...
+  Found 2 total records, 1 ratable bot replies
+  >>> Rating failed for kss_20260220_144519_610_bqt1T8aa: [TencentCloudSDKException] code:InternalError message:内部服务错误，请稍后重试。 requestId:07465cd7-4214-4eae-959e-4ae552895b6d
+
+[19/20] Vague complaint
+  Turn 1: User: "your service is the worst"
+           Bot:  "I notice you might need extra help. Would you like to speak with a customer serv..."
+  Fetching records from API...
+  Found 2 total records, 1 ratable bot replies
+  >>> Rating failed for dIz_20260220_144528_395_Yq9CoCaD: [TencentCloudSDKException] code:InternalError message:内部服务错误，请稍后重试。 requestId:9b60da99-6133-4ed3-84c1-79d622c9e8e6
+
+[20/20] Agent request in Romanian
+  Turn 1: User: "Vreau sa vorbesc cu un agent"
+           Bot:  "I notice you might need extra help. Would you like to speak with a customer serv..."
+  Fetching records from API...
+  Found 2 total records, 1 ratable bot replies
+  >>> Rating failed for Aga_20260220_144536_165_jkTIZFb7: [TencentCloudSDKException] code:InternalError message:内部服务错误，请稍后重试。 requestId:b68349a2-244e-4c8e-9d39-7f725ad16714
+
+==================================================
+Done! Sent 0 like(s) and 0 dislike(s) to ADP.
+Check Analytics → Conversation History (Message Rating) and Dissatisfied Q&As.
+(May take 1-2 minutes to appear.)
